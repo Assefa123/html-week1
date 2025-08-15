@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Multi-Section HTML5 Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        header, footer {
+            background-color: #f4f4f4;
+            padding: 15px;
+            text-align: center;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #999;
+            padding: 8px;
+            text-align: left;
+        }
+        form {
+            margin-top: 15px;
+        }
+        fieldset {
+            margin-bottom: 15px;
+            padding: 10px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-top: 8px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 6px;
+            margin-top: 4px;
+        }
+        button {
+            background-color: #333;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #555;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Multi-Section HTML5 Page</h1>
+    <p>Showcasing Lists, Tables, Media & Forms</p>
+</header>
+
+<section>
+    <h2>Top 5 Web Development Skills</h2>
+    <ol>
+        <li>HTML5 &amp; Semantic Structure</li>
+        <li>CSS3 &amp; Responsive Design</li>
+        <li>JavaScript &amp; Interactivity</li>
+        <li>Version Control (Git &amp; GitHub)</li>
+        <li>Web Performance Optimization</li>
+    </ol>
+</section>
+
+<section>
+    <h2>Web Development Languages Overview</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Language</th>
+                <th>Primary Use</th>
+                <th>First Release</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>HTML</td>
+                <td>Structure of web pages</td>
+                <td>1993</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Styling of web pages</td>
+                <td>1996</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Interactivity and logic</td>
+                <td>1995</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section>
+    <h2>Media Showcase</h2>
+    <img src="sample.jpg" alt="Sample Image">
+</section>
+
+<section>
+    <h2>Registration Form</h2>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" value="John Doe">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" value="example@email.com">
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" value="123-456-7890">
+        </fieldset>
+
+        <fieldset>
+            <legend>Account Details</legend>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+
+            <label for="confirm">Confirm Password:</label>
+            <input type="password" id="confirm" name="confirm">
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences</legend>
+            <label for="country">Country:</label>
+            <select id="country" name="country">
+                <option>--Select--</option>
+                <option>Ethiopia</option>
+                <option>USA</option>
+                <option>UK</option>
+            </select>
+
+            <p>Subscription Plan:</p>
+            <label><input type="radio" name="plan" value="Basic"> Basic</label>
+            <label><input type="radio" name="plan" value="Premium"> Premium</label>
+
+            <label><input type="checkbox" name="newsletter"> Subscribe to our newsletter</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+            <label for="bio">Short Bio:</label>
+            <textarea id="bio" name="bio" placeholder="Tell us about yourself..."></textarea>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 My HTML5 Page. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
